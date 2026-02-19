@@ -1,0 +1,65 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(135deg, #677bd5 0%, #83aae8 100%);
+  min-height: 100vh;
+}
+
+/* Custom scrollbar */
+/* ULTRA STRONG SCROLLBAR - Guaranteed to work */
+html {
+  overflow-y: scroll !important;
+}
+
+::-webkit-scrollbar {
+  width: 14px !important;
+  background-color: #e019fd !important;
+  display: block !important;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #b30dcc !important;
+  border-radius: 10px !important;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #9c27b0 !important;
+  border-radius: 10px !important;
+  border: 2px solid #b016c3 !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #7b1fa2 !important;
+}
+
+/* Card hover effect */
+.MuiCard-root {
+  transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+}
+
+.MuiCard-root:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Animation */
+@keyframes slideIn {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.MuiPaper-root {
+  animation: slideIn 0.5s ease-out;
+}
